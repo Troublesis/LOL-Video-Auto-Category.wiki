@@ -16,9 +16,11 @@ If there is any undefined champion icons were cropped. We need to include the ne
 Store new championIcon files in the Champion Icon Folder    Champion Name\skinName.jpg<br/>
 ![alt text](https://github.com/Troublesis/LOL-Video-Auto-Category/blob/master/Screenshots/championIconFolder.jpg "Champion Icon Folder Screenshot")<br/><br/>
 ### Step 2:<br/>
-Add new champion icon file name in championDictionary.py<br/>
+~~Add new champion icon file name in championDictionary.py<br/>~~
 ![alt text](https://github.com/Troublesis/LOL-Video-Auto-Category/blob/master/Screenshots/championDictionary.jpg "Champion Dictionary Screenshot")<br/>
-Sample: store new champion icon image to Champion Icon/Aatrox/mecha-aatrox.jpg<br/>
-original line ===> 'Aatrox':['Aatrox_OriginalSquare.png','Aatrox_JusticarSquare.png'],<br/>
-edit the line ===> 'Aatrox':['Aatrox_OriginalSquare.png','Aatrox_JusticarSquare.png','mecha-aatrox.jpg'],<br/>
+~~Sample: store new champion icon image to Champion Icon/Aatrox/mecha-aatrox.jpg<br/>~~
+~~original line ===> 'Aatrox':['Aatrox_OriginalSquare.png','Aatrox_JusticarSquare.png'],<br/>~~
+~~edit the line ===> 'Aatrox':['Aatrox_OriginalSquare.png','Aatrox_JusticarSquare.png','mecha-aatrox.jpg'],<br/>~~
+championDict.py has been modified. You only need to store the new undefined championIcon image file into the champion folder. It will automaticlly result generate dictionary.<br/>
+![alt text](https://github.com/Troublesis/LOL-Video-Auto-Category/blob/master/Screenshots/newChampionDictCode.jpg "New Champion Dictionary Screenshot")<br/>
 
